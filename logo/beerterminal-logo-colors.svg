@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" viewBox="0 0 250 50" xmlns="http://www.w3.org/2000/svg">
+ <rect width="50" height="50" fill="#fbb117"/>
+ <rect x="50" width="50" height="50" fill="#fbda83"/>
+ <rect x="100" width="50" height="50" fill="#dafbff"/>
+ <rect x="150" width="50" height="50" fill="#fff"/>
+ <g font-size="7px">
+  <text x="5" y="10">#FBB117</text>
+  <text x="55" y="10">#FBDA83</text>
+  <text x="105" y="10">#DAFBFF</text>
+  <text x="155" y="10">#FFFFFF</text>
+ </g>
+ <rect x="200" width="50" height="50"/>
+ <text x="205" y="10" fill="#ffffff" font-size="7px">#000000</text>
+</svg>
